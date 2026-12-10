@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How SOMNIS works | The Daylight Courier</title>
+<meta name="description" content="How SOMNIS works, step by step through one night.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230d1020'/%3E%3Cpath d='M19 6a10 10 0 1 0 7 16A8 8 0 0 1 19 6z' fill='%23aab4ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="index.html"><span>The</span> Daylight Courier</a>
+  <div class="ticker" aria-label="Latest headlines">
+    <span class="live"><i></i>Live</span>
+    <div class="tick"><div class="tick-track">
+      <span><b>Veil</b> confirms SOMNIS 3 ships in January</span>
+      <span><b>Study:</b> 1 in 9 long-term users show cognitive fatigue</span>
+      <span><b>Right to Rest</b> marches planned in six Asian cities</span>
+      <span><b>Free-tier riders</b> release an ad blocker for Drift</span>
+      <span><b>Veil</b> confirms SOMNIS 3 ships in January</span>
+      <span><b>Study:</b> 1 in 9 long-term users show cognitive fatigue</span>
+      <span><b>Right to Rest</b> marches planned in six Asian cities</span>
+      <span><b>Free-tier riders</b> release an ad blocker for Drift</span>
+    </div></div>
+  </div>
+</div></header>
+
+<nav class="secnav" aria-label="Sections"><div class="wrap">
+  <a href="how-it-works.html" class="on" aria-current="page">How it works</a>
+  <a href="interviews.html">Interviews</a>
+  <a href="society.html#users">Who uses it</a>
+  <a href="medicine.html">Medicine</a>
+  <a href="medicine.html#timeline">Timeline</a>
+  <a href="critiques.html">Critiques</a>
+  <a href="communities.html">Communities</a>
+  <a href="art.html">Art</a>
+</div></nav>
+
+<main id="top">
+<header class="phero"><img src="images/headband-dock.jpg" alt=""><div class="phero-shade"></div><div class="wrap phero-copy"><p class="kicker">Explainer</p><h1>Sleep without losing the night</h1><p>One headband, four modes and one catch: about 90% of normal rest.</p></div></header>
+
+<!-- HOW IT WORKS: scroll story -->
+<section id="how" class="block">
+  <div class="wrap head reveal"><p class="kicker">Explainer</p><h2>How SOMNIS works</h2><p class="sub">Scroll through one night.</p></div>
+  <div class="wrap story">
+    <div class="story-media" aria-hidden="true">
+      <img class="on" data-step="0" src="images/headband.jpg" alt="">
+      <img data-step="1" src="images/drift.jpg" alt="">
+      <img data-step="2" src="images/body-ledger.jpg" alt="">
+      <img data-step="3" src="images/stasis-pod.jpg" alt="">
+    </div>
+    <div class="story-steps">
+      <article class="step" data-step="0"><span class="num">01</span><h3>Put it on</h3><p>A thin neural-mesh headband. You fall asleep as usual.</p><img class="step-img" src="images/headband.jpg" alt="SOMNIS headband on its charging cradle"></article>
+      <article class="step" data-step="1"><span class="num">02</span><h3>Your body sleeps, you don't</h3><p>The brainstem and body go into deep sleep. Self-awareness stays on, inside <b>Drift</b>: a world built from your own memories.</p><img class="step-img" src="images/drift.jpg" alt="Drift: a moonlit dream city beside water"></article>
+      <article class="step" data-step="2"><span class="num">03</span><h3>It watches your body</h3><p><b>Body Ledger</b> tracks recovery, heart rate and sleep debt, and ends Drift early if you need rest.</p><img class="step-img" src="images/body-ledger.jpg" alt="Body Ledger health dashboard"></article>
+      <article class="step" data-step="3"><span class="num">04</span><h3>The catch</h3><p>You get about <b>90%</b> of a normal night's rest. After three years, about 1 in 9 users develop cognitive fatigue.</p><img class="step-img" src="images/stasis-pod.jpg" alt="A patient in a Stasis pod"></article>
+    </div>
+  </div>
+
+  <div class="wrap night reveal">
+    <div class="night-head"><h3>Inside one night</h3><p>Drag the slider.</p></div>
+    <div class="night-scroll"><svg id="nightSvg" viewBox="0 0 900 270" role="img" aria-label="Body sleep stages and mind state across an eight-hour night"></svg></div>
+    <input id="nightT" type="range" min="0" max="480" value="140" aria-label="Time of night">
+    <div class="night-ro"><div><small>Time</small><b id="nTime">01:20</b></div><div><small>Body</small><b id="nBody">Deep sleep</b></div><div><small>Mind</small><b id="nMind">Awake in Drift</b></div></div>
+  </div>
+
+  <div class="wrap modes reveal">
+    <div><b>Drift</b><span>Shared dream world from your memories</span></div>
+    <div><b>Archive</b><span>Save, replay and share your nights</span></div>
+    <div><b>Night Shift</b><span>Work or study while you sleep</span></div>
+    <div><b>Body Ledger</b><span>Recovery score and early health warnings</span></div>
+  </div>
+</section>
+
+<section class="block alt next-block"><div class="wrap head"><p class="kicker">Keep reading</p><h2>More from this report</h2></div><div class="wrap pgrid three" id="next"></div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span>The</span> Daylight Courier</a>
+  <p>© 2050 The Daylight Courier, Shanghai</p>
+  <p class="disclaimer">Fictional website for a course project (Emerging Technologies and Computational Arts, NYU Shanghai) by Lucas Huang, Dylan Nagel and Allen Chand. SOMNIS, Veil Neurosystems and every person, company and event here are invented. Interviewees are people playing characters, with consent. Images generated with AI by the group; text and code drafted with Claude.</p>
+</div></footer>
+
+</body>
+</html>
